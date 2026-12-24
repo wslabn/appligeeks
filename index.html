@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppliGeeks | Business Phones, IT Support &amp; Remote Workforce Solutions</title>
+  <meta name="description" content="AppliGeeks provides business phone services, remote workforce solutions, IT support and custom development. Large business solutions at a small business price.">
+  <meta name="theme-color" content="#2f5597">
+  <meta property="og:title" content="AppliGeeks | Phones, Computers, Repairs">
+  <meta property="og:description" content="Business phones, remote workforce solutions, IT support and development for growing businesses.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="preload" as="image" href="assets/img/hero.webp">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+    <symbol id="i-fax" viewBox="0 0 24 24"><path d="M7 3h8l4 4v3h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h1V5a2 2 0 0 1 2-2zm0 2v5h12V8h-3a1 1 0 0 1-1-1V5H7zm1 9v2h8v-2H8z"/></symbol>
+    <symbol id="i-voicemail" viewBox="0 0 24 24"><path d="M18.5 6a5.5 5.5 0 0 0-4.6 8.5H10.1A5.5 5.5 0 1 0 5.5 17h13a5.5 5.5 0 0 0 0-11zm-13 8a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5zm13 0a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10h3v10H4zm6.5 0V4h3v16h-3zM17 20v-7h3v7h-3z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M3 21V9h4v12H3zm7 0V3h4v18h-4zm7 0v-8h4v8h-4z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></symbol>
+    <symbol id="i-desktop" viewBox="0 0 24 24"><path d="M3 4h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-7v2h3v2H7v-2h3v-2H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9.5 4.3 4.3 0 0 1 17.5 18H7z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M17 9h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V10a1 1 0 0 1 1-1h1V7a5 5 0 0 1 10 0v2zm-8 0h6V7a3 3 0 0 0-6 0v2z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L21 7.5 19.6 6z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.5 7v.1L12 12.4 19.5 7.1V7L12 12.2z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8.6 16.6-4.6-4.6 4.6-4.6L10 8.8 6.8 12l3.2 3.2-1.4 1.4zm6.8 0-1.4-1.4 3.2-3.2L14 8.8l1.4-1.4 4.6 4.6-4.6 4.6z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm0 10h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1zm3-7v2h2V6H7zm0 10v2h2v-2H7z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.7 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="AppliGeeks home">
+        <img src="assets/img/logo.png" alt="AppliGeeks: Phones, Computers, Repairs" width="150" height="50">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#phones">Phone Services</a>
+        <a href="#remote">Remote Workforce</a>
+        <a href="#support">Support</a>
+        <a href="#development">Development</a>
+        <a class="nav-login" href="https://pcrt.appligeeks.com/portal/login.php">Client Login</a>
+        <a class="btn btn-accent btn-sm" href="#contact">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Phones &bull; Computers &bull; Repairs</p>
+        <h1>Value and stability for your growing business.</h1>
+        <p class="hero-lead">Large business solutions at a small business price. End to end technology support, from your phone system to your remote team.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="#services">Explore services</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg class="icon"><use href="#i-check"/></svg> Flexible service plans</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Remote and onsite support</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> No long upfront contracts</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Services overview -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">What we do</p>
+          <h2>Keeping you connected, wherever you are</h2>
+          <p>That is our focus. We provide the solutions and equipment that keep you and your staff reachable, productive and supported. Going on vacation while payroll is due? With our remote access solutions you never have to skip it.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card">
+            <img src="assets/img/phones.webp" alt="Two people on a call through a string telephone" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Phone Services</h3>
+              <p>Seamless integration into any part of your business, with the flexibility to compete in today's market.</p>
+              <a class="card-link" href="#phones">Learn more &rarr;</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/contact.webp" alt="Smiling remote worker on a laptop" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Work Anywhere</h3>
+              <p>Secure, flexible remote solutions. Let the whole world be your talent pool.</p>
+              <a class="card-link" href="#remote">Learn more &rarr;</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/support.webp" alt="Support technician working at a desk" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Support Services</h3>
+              <p>Skilled technicians who resolve your challenges quickly and efficiently.</p>
+              <a class="card-link" href="#support">Learn more &rarr;</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/img/dev.webp" alt="Business analytics on a tablet" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Development</h3>
+              <p>From cloud services to business analytics, technology built around your needs.</p>
+              <a class="card-link" href="#development">Learn more &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phones -->
+    <section class="section section-tint" id="phones">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Phone Services</p>
+          <h2>Get more out of your business phone service</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-scale"/></svg></span>
+            <h3>On demand scaling</h3>
+            <p>Never lose a customer to a busy signal, and never pay for lines you don't need. From one line to unlimited, on demand.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-fax"/></svg></span>
+            <h3>Fax portal</h3>
+            <p>Send and receive faxes from anywhere. No more waiting at the machine, and nothing to print.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-voicemail"/></svg></span>
+            <h3>Voicemail to email</h3>
+            <p>See new messages sooner and respond faster. Your voicemail goes wherever you go.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+            <h3>Answer anywhere</h3>
+            <p>In the office or on the go, at home or on vacation, across multiple offices. Any phone, any device, never a missed call.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-chart"/></svg></span>
+            <h3>Call tracking</h3>
+            <p>Track calls from billboards, ads, email and other campaigns to see what drives your business.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+            <h3>Text messaging</h3>
+            <p>Two way texting with your customers. Text enabled numbers give you a local presence anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Remote -->
+    <section class="section" id="remote">
+      <div class="container split">
+        <div class="split-media">
+          <img src="assets/img/remote.webp" alt="Remote worker on a video call" loading="lazy" width="900" height="600">
+        </div>
+        <div class="split-copy">
+          <p class="eyebrow eyebrow-dark">Remote Workforce</p>
+          <h2>A remote workforce is a flexible workforce</h2>
+          <p>We offer cloud and onsite solutions to fit your business needs and budget. Employees can keep working from home, even when they or their children are sick.</p>
+          <ul class="chips">
+            <li><svg class="icon"><use href="#i-lock"/></svg> VPN solutions</li>
+            <li><svg class="icon"><use href="#i-desktop"/></svg> Virtual desktops</li>
+            <li><svg class="icon"><use href="#i-server"/></svg> Endpoint management</li>
+            <li><svg class="icon"><use href="#i-shield"/></svg> Network security</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section class="section section-tint" id="support">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Support Services</p>
+          <h2>Support that grows with your business</h2>
+          <p>We provide remote support for your workstations, servers and network, plus onsite support and project management. As your business grows, so does your need for IT support, and our plans grow with it.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card card-flat">
+            <img src="assets/img/wah.webp" alt="Technician providing remote support over video" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Remote support</h3>
+              <p>Wherever you need it, remote support keeps you and your business moving.</p>
+            </div>
+          </article>
+          <article class="card card-flat">
+            <img src="assets/img/onsite.webp" alt="Technician patching network cables" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Onsite support</h3>
+              <ul class="ticks">
+                <li>Computer repair</li>
+                <li>Network configuration</li>
+                <li>Backup &amp; recovery</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card card-flat">
+            <img src="assets/img/plans.webp" alt="Handshake" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Flexible service plans</h3>
+              <p>No long upfront contracts. Each plan is built to fit your business.</p>
+            </div>
+          </article>
+          <article class="card card-flat">
+            <img src="assets/img/projects.webp" alt="Team meeting around a table" loading="lazy" width="900" height="600">
+            <div class="card-body">
+              <h3>Project management</h3>
+              <p>Projects of any size and scope. Clear communication and planning keep them on track.</p>
+            </div>
+          </article>
+        </div>
+        <p class="support-cta">Already a customer? <a class="btn btn-primary btn-sm" href="Appligeeks_support.exe">Download Remote Support</a></p>
+      </div>
+    </section>
+
+    <!-- Development -->
+    <section class="section" id="development">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Development</p>
+          <h2>Digital experiences across every platform</h2>
+          <p>We help build business models that deliver unique digital experiences, with a full portfolio of services to support your mission critical applications.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-cloud"/></svg></span>
+            <h3>App hosting</h3>
+            <p>Hosting onsite or in the cloud. We help manage the performance and functionality of your infrastructure.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-code"/></svg></span>
+            <h3>Experience</h3>
+            <p>Simple or complex, we work with you to design and develop a product that fits how your business works.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-star"/></svg></span>
+            <h3>Quality</h3>
+            <p>We challenge the norm and adopt new technologies, practices and quality assurance methods as they prove themselves.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's talk about what your business needs</h2>
+          <p>Send us a message and a technician will get back to you. Existing customers can use the client portal or the remote support download.</p>
+          <p class="contact-line"><svg class="icon"><use href="#i-mail"/></svg> <a href="mailto:support@appligeeks.com">support@appligeeks.com</a></p>
+          <p class="contact-line"><svg class="icon"><use href="#i-lock"/></svg> <a href="https://pcrt.appligeeks.com/portal/login.php">Client portal login</a></p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">How can we help?</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="btn btn-accent" type="submit">Send message</button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="assets/img/logo.png" alt="AppliGeeks" width="120" height="40">
+      <p>&copy; <span id="year">2025</span> AppliGeeks. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
