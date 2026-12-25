@@ -21,18 +21,43 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // Placeholder contact handler: opens the visitor's mail client with the
-  // message prefilled. Replace with a server-side endpoint when one exists.
+  // Contact form: posts to contact.php and shows the result inline.
   var form = document.getElementById('contact-form');
   var note = document.getElementById('form-note');
+  var button = form.querySelector('button[type="submit"]');
+  document.getElementById('ts').value = String(Date.now());
+
+  function show(message, ok) {
+    note.textContent = message;
+    note.className = 'form-note ' + (ok ? 'ok' : 'err');
+  }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    var data = new FormData(form);
-    var subject = 'Website inquiry from ' + data.get('name');
-    var body = data.get('message') + '\n\n' + data.get('name') + '\n' + data.get('email');
-    window.location.href = 'mailto:support@appligeeks.com' +
-      '?subject=' + encodeURIComponent(subject) +
-      '&body=' + encodeURIComponent(body);
-    note.textContent = 'Opening your email app. If nothing happens, email support@appligeeks.com directly.';
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    button.disabled = true;
+    show('Sending...', true);
+    fetch(form.action, { method: 'POST', body: new FormData(form) })
+      .then(function (res) {
+        return res.json().catch(function () { return { ok: false }; }).then(function (data) {
+          return { status: res.status, data: data };
+        });
+      })
+      .then(function (r) {
+        if (r.data.ok) {
+          form.reset();
+          document.getElementById('ts').value = String(Date.now());
+          show(r.data.message, true);
+        } else {
+          show(r.data.message || 'Sorry, something went wrong. Please email support@appligeeks.com.', false);
+        }
+      })
+      .catch(function () {
+        show('Could not reach the server. Please email support@appligeeks.com.', false);
+      })
+      .then(function () { button.disabled = false; });
   });
 })();

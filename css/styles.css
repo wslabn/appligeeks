@@ -129,6 +129,10 @@ p { margin: 0 0 1em; }
 .contact-form .btn { width: 100%; }
 .form-note { margin: .9rem 0 0; font-size: .9rem; color: var(--muted); min-height: 1.4em; }
 
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-note.ok { color: #1c7a3d; }
+.form-note.err { color: #b3261e; }
+
 /* Footer */
 .site-footer { background: #fff; border-top: 1px solid var(--line); padding-block: 2rem; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }

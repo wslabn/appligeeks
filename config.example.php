@@ -13,9 +13,12 @@ return [
         'to'       => 'support@appligeeks.com',
     ],
     'twilio' => [
-        'account_sid' => '',
-        'api_key_sid' => '',
+        'account_sid'    => '',
+        'auth_token'     => '',   // use api_key_* below instead when possible
+        'api_key_sid'    => '',
         'api_key_secret' => '',
-        'from_number' => '',
+        'from_number'    => '',   // Twilio number used to place calls and send texts
+        'notify_number'  => '',   // your number that receives website texts
+        'call_twiml_url' => '',   // TwiML Bin URL played when the call connects
     ],
 ];

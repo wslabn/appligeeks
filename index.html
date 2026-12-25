@@ -265,13 +265,18 @@
           <p class="contact-line"><svg class="icon"><use href="#i-mail"/></svg> <a href="mailto:support@appligeeks.com">support@appligeeks.com</a></p>
           <p class="contact-line"><svg class="icon"><use href="#i-lock"/></svg> <a href="https://pcrt.appligeeks.com/portal/login.php">Client portal login</a></p>
         </div>
-        <form class="contact-form" id="contact-form">
+        <form class="contact-form" id="contact-form" action="contact.php" method="post" novalidate>
           <label for="name">Name</label>
           <input id="name" name="name" type="text" autocomplete="name" required>
           <label for="email">Email</label>
           <input id="email" name="email" type="email" autocomplete="email" required>
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" rows="5" required></textarea>
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="ts" id="ts" value="">
           <button class="btn btn-accent" type="submit">Send message</button>
           <p class="form-note" id="form-note" role="status"></p>
         </form>
