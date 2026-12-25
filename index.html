@@ -64,7 +64,7 @@
         <p class="hero-lead">Large business solutions at a small business price. End to end technology support, from your phone system to your remote team.</p>
         <div class="hero-actions">
           <a class="btn btn-accent" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="#services">Explore services</a>
+          <button class="btn btn-ghost" type="button" data-open-call>Request a call</button>
         </div>
         <ul class="hero-points">
           <li><svg class="icon"><use href="#i-check"/></svg> Flexible service plans</li>
@@ -262,6 +262,7 @@
           <p class="eyebrow">Contact</p>
           <h2>Let's talk about what your business needs</h2>
           <p>Send us a message and a technician will get back to you. Existing customers can use the client portal or the remote support download.</p>
+          <p><button class="btn btn-accent" type="button" data-open-call>Call me back</button></p>
           <p class="contact-line"><svg class="icon"><use href="#i-lock"/></svg> <a href="https://pcrt.appligeeks.com/portal/login.php">Client portal login</a></p>
         </div>
         <form class="contact-form" id="contact-form" action="contact.php" method="post" novalidate>
@@ -289,6 +290,25 @@
       <p>&copy; <span id="year">2025</span> AppliGeeks. All rights reserved.</p>
     </div>
   </footer>
+
+  <dialog class="call-dialog" id="call-dialog" aria-labelledby="call-title">
+    <form id="call-form" action="call.php" method="post" novalidate>
+      <h2 id="call-title">Request a call</h2>
+      <p>Enter your phone number and we will call you right away. Please have your phone ready.</p>
+      <label for="phone">Your phone number</label>
+      <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 123-4567" required>
+      <div class="hp" aria-hidden="true">
+        <label for="call-website">Leave this field empty</label>
+        <input id="call-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="hidden" name="ts" id="call-ts" value="">
+      <div class="dialog-actions">
+        <button class="btn btn-accent" type="submit">Call me</button>
+        <button class="btn btn-cancel" type="button" data-close-call>Cancel</button>
+      </div>
+      <p class="form-note" id="call-note" role="status"></p>
+    </form>
+  </dialog>
 
   <script src="js/main.js"></script>
 </body>

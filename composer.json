@@ -1,6 +1,7 @@
 {
     "require": {
         "php": ">=8.0",
-        "phpmailer/phpmailer": "^7.5"
+        "phpmailer/phpmailer": "^7.5",
+        "twilio/sdk": "^8.15"
     }
 }

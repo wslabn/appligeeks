@@ -21,4 +21,10 @@ return [
         'notify_number'  => '',   // your number that receives website texts
         'call_twiml_url' => '',   // TwiML Bin URL played when the call connects
     ],
+    // Optional. Limits for the "call me back" button (defaults shown).
+    // 'call_limits' => [
+    //     'per_number' => ['max' => 1,  'window' => 3600],
+    //     'per_ip'     => ['max' => 3,  'window' => 3600],
+    //     'per_day'    => ['max' => 50, 'window' => 86400],
+    // ],
 ];

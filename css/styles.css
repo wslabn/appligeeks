@@ -133,6 +133,18 @@ p { margin: 0 0 1em; }
 .form-note.ok { color: #1c7a3d; }
 .form-note.err { color: #b3261e; }
 
+.call-dialog { border: 0; border-radius: var(--radius); padding: 2rem; width: min(440px, calc(100% - 2rem)); box-shadow: 0 25px 60px rgba(0,0,0,.35); color: var(--ink); }
+.call-dialog::backdrop { background: rgba(18,36,74,.6); }
+.call-dialog h2 { font-size: 1.5rem; }
+.call-dialog p { color: var(--muted); }
+.call-dialog label { display: block; font-weight: 600; font-size: .9rem; margin: 0 0 .3rem; }
+.call-dialog input[type="tel"] { width: 100%; padding: .75rem .9rem; border: 1px solid #c8d1e0; border-radius: 10px; font: inherit; margin-bottom: 1.1rem; }
+.call-dialog input[type="tel"]:focus { outline: 3px solid rgba(244,132,32,.35); border-color: var(--orange); }
+.dialog-actions { display: flex; gap: .8rem; }
+.dialog-actions .btn { flex: 1; }
+.btn-cancel { background: transparent; border-color: var(--line); color: var(--muted); }
+.btn-cancel:hover { background: var(--tint); }
+
 /* Footer */
 .site-footer { background: #fff; border-top: 1px solid var(--line); padding-block: 2rem; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
