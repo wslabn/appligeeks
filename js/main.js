@@ -52,11 +52,11 @@
           document.getElementById('ts').value = String(Date.now());
           show(r.data.message, true);
         } else {
-          show(r.data.message || 'Sorry, something went wrong. Please email support@appligeeks.com.', false);
+          show(r.data.message || 'Sorry, something went wrong. Please try again later.', false);
         }
       })
       .catch(function () {
-        show('Could not reach the server. Please email support@appligeeks.com.', false);
+        show('Could not reach the server. Please try again later.', false);
       })
       .then(function () { button.disabled = false; });
   });

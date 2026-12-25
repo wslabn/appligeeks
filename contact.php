@@ -93,7 +93,7 @@ $configFile = __DIR__ . '/config.php';
 $autoload = __DIR__ . '/vendor/autoload.php';
 if (!is_file($configFile) || !is_file($autoload)) {
     error_log('contact.php: missing config.php or vendor/autoload.php');
-    respond(500, false, 'Sorry, we could not send your message. Please email us directly.');
+    respond(500, false, 'Sorry, we could not send your message. Please try again later.');
 }
 $config = require $configFile;
 require $autoload;
@@ -125,7 +125,7 @@ try {
     $mail->send();
 } catch (MailException $e) {
     error_log('contact.php mail error: ' . $e->getMessage());
-    respond(500, false, 'Sorry, we could not send your message. Please email us directly.');
+    respond(500, false, 'Sorry, we could not send your message. Please try again later.');
 }
 
 $hits[] = $now;
