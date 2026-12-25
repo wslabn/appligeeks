@@ -1,0 +1,21 @@
+# Block direct web access to secrets, config and project metadata.
+# Apache 2.4 syntax with a 2.2 fallback.
+<FilesMatch "^(config(\.example)?\.php|\.env.*|composer\.(json|lock)|package(-lock)?\.json|gulpfile\.js|.*\.log|.*\.md)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Hide dotfiles and folders (.git, .htaccess, .env) except .well-known
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule "(^|/)\.(?!well-known/)" - [F,L]
+    RewriteRule "^(vendor|node_modules|emails)(/|$)" - [F,L]
+</IfModule>
+
+# No directory listings
+Options -Indexes

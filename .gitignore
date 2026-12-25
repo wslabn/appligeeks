@@ -1,0 +1,9 @@
+# Secrets: never commit
+config.php
+.env
+
+# Dependencies and local files
+node_modules/
+vendor/
+debug.log
+*.log
